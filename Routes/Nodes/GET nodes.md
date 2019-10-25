@@ -12,17 +12,12 @@ GET https://api.farmlab.team/nodes/
 
 Do not supply request params with this method.
 
-### Required request headers
-
-| Name | Value |
-|:-----|:------|
-| Authorization | -Token- |
-
 ### Optional request headers
 
 | Name | Value |
 |:-----|:------|
-| accept | application/json |
+| Accept | application/json |
+| Authorization | -Token- |
 
 ### Request body
 
@@ -46,7 +41,6 @@ GET https://api.farmlab.team/nodes
     "_id": "5dac6817b97a6629ec4ec805",
     "label": "Development Node Alfa",
     "liveSince": "2019-10-20T13:58:47.025Z",
-    "__v": 0
   },
   {
     "status": true,
@@ -54,7 +48,6 @@ GET https://api.farmlab.team/nodes
     "_id": "53hu208eefa6629ec4ec9906",
     "label": "Development Node Beta",
     "liveSince": "2019-23-20T13:58:47.025Z",
-    "__v": 0
   },
   ...
 ]

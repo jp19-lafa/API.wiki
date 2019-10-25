@@ -24,7 +24,7 @@ GET https://api.farmlab.team/nodes/:id/sensors
 
 | Name | Value |
 |:-----|:------|
-| accept | application/json |
+| Accept | application/json |
 
 ### Request body
 
@@ -43,8 +43,8 @@ GET https://api.farmlab.team/nodes/5dac6817b97a6629ec4ec805/sensors?limit=2
 ``` json
 {
   "sensors": {
-    "airtemp": [...],
-    "watertemp": [...],
+    "airtemp": [],
+    "watertemp": [],
     "lightstr": [
       {
         "value": 2300,
@@ -55,8 +55,8 @@ GET https://api.farmlab.team/nodes/5dac6817b97a6629ec4ec805/sensors?limit=2
         "timestamp": "2019-10-21T07:50:15.946Z"
       }
     ],
-    "airhumidity": [...],
-    "waterph": [...]
+    "airhumidity": [],
+    "waterph": []
   },
   "actuators": {
     "lightint": {
