@@ -17,7 +17,7 @@ Do not supply request params with this method.
 | Name | Value |
 |:-----|:------|
 | Accept | application/json |
-| Authorization | -Token- |
+| Authorization | token |
 
 ### Request body
 
