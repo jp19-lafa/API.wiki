@@ -15,7 +15,7 @@ Do not supply request params with this method.
 
 | Name | Value |
 |:-----|:------|
-| Accept | application/json |
+| accept | application/json |
 
 ### Request body
 
@@ -23,8 +23,8 @@ In the request BODY, provide the following body parameters with values.
 
 | Key | Type | Description |
 |:----|:-----|:------------|
-| email | String | The username of the current user. |
-| password | String | The password of the current user. |
+| email | string | The username of the current user. |
+| password | string | The password of the current user. |
 
 ### Example
 
