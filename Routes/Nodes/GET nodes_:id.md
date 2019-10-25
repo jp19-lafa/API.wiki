@@ -69,7 +69,6 @@ GET https://api.farmlab.team/nodes/5dac6817b97a6629ec4ec805
   "actions": [],
   "_id": "5dac6817b97a6629ec4ec805",
   "label": "Development Node Alfa",
-  "macAddress": "AA:AA:AA:AA:AA:AA",
   "liveSince": "2019-10-20T13:58:47.025Z",
   "__v": 0
 }
