@@ -35,8 +35,8 @@ POST https://api.farmlab.team/auth/login
 
 BODY
 {
-	"email": "admin@farmlab.team",
-	"password": "IAmAdministrator"
+    "email": "admin@farmlab.team",
+    "password": "IAmAdministrator"
 }
 ```
 
