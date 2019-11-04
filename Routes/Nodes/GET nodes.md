@@ -17,7 +17,7 @@ Do not supply request params with this method.
 | Name | Value |
 |:-----|:------|
 | Accept | application/json |
-| Authorization | token |
+| Authorization | Bearer Token |
 
 ### Request body
 
@@ -55,5 +55,4 @@ GET https://api.farmlab.team/nodes
 
 ### Remarks
 
-None
-
+This only returns nodes where the currently logged in user is part of a node's members.

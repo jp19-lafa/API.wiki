@@ -1,6 +1,6 @@
 # GET /nodes
 
-GET the details of a node.
+GET the details and sensor readings of a node.
 
 ### HTTP Request
 
@@ -8,16 +8,23 @@ GET the details of a node.
 GET https://api.farmlab.team/nodes/:id
 ```
 
-### Request parameters
+### Optional Request parameters
 
-Do not supply request params with this method.
+| Name | Value | Default |
+|:-----|:------|:--------|
+| limit | number | 1 |
+
+### Required request headers
+
+| Name | Value |
+|:-----|:------|
+| Authorization | Bearer Token |
 
 ### Optional request headers
 
 | Name | Value |
 |:-----|:------|
 | Accept | application/json |
-| Authorization | token |
 
 ### Request body
 
@@ -28,7 +35,7 @@ Do not supply a body with this method.
 ##### Request
 
 ``` 
-GET https://api.farmlab.team/nodes/5dac6817b97a6629ec4ec805
+GET https://api.farmlab.team/nodes/5dac6817b97a6629ec4ec805?limit=2
 ```
 
 ##### Response
@@ -38,7 +45,16 @@ GET https://api.farmlab.team/nodes/5dac6817b97a6629ec4ec805
   "sensors": {
     "airtemp": [],
     "watertemp": [],
-    "lightstr": [],
+    "lightstr": [
+      {
+        "value": 2300,
+        "timestamp": "2019-10-21T07:55:34.824Z"
+      },
+      {
+        "value": 2300,
+        "timestamp": "2019-10-21T07:50:15.946Z"
+      }
+    ],
     "airhumidity": [],
     "waterph": []
   },
@@ -59,9 +75,12 @@ GET https://api.farmlab.team/nodes/5dac6817b97a6629ec4ec805
   "status": true,
   "allowPublicStats": true,
   "members": [
-    "5da9f9d8385cce1829a663bb"
+    {
+      "_id": "5da9f9d8385cce1829a663bb",
+      "firstname": "Administrator",
+      "lastname": "Global"
+    }
   ],
-  "actions": [],
   "_id": "5dac6817b97a6629ec4ec805",
   "label": "Development Node Alfa",
   "liveSince": "2019-10-20T13:58:47.025Z"
