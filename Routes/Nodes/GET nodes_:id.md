@@ -12,7 +12,7 @@ GET https://api.farmlab.team/nodes/:id
 
 | Name | Value | Default | Required |
 |:-----|:------|:--------|:-------|
-| limit | nubmer | 3 | No |
+| limit | number | 3 | No |
 
 ### Required request headers
 
