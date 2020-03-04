@@ -9,7 +9,7 @@
   <p align="center">
     Wiki for farmlab
     <br />
-    <a href="https://github.com/jp19-lafa/Documentation/wiki"><strong>Explore the docs »</strong></a>
+    <a href="https://documenter.getpostman.com/view/8334027/SWEB1avD?version=latest"><strong>Explore the docs »</strong></a>
     <br />
     <br />
     <a href="https://github.com/jp19-lafa/Documentation/issues">Report Bug</a>
